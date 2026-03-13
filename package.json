@@ -1,0 +1,12 @@
+{
+  "name": "claude-openai-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Telegram remote-control bridge for OpenAI Codex and Claude Code running on your Mac.",
+  "scripts": {
+    "start": "node telegram-bridge.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
